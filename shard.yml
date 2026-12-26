@@ -1,0 +1,10 @@
+name: ara4699
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Maker Atlas — trilingual catalog of the 99 ARA 46xx Robotics, Electronics & Maker Culture agents with search and theme/role filters (ARA 4699, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4699:
+    main: src/main.cr
